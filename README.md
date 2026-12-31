@@ -11,6 +11,8 @@ Mars: Last Colony is Team NAA's entry for the NASA Space Apps Challenge 2026. It
 
 Every number in the game is linked to its source on the sources page. The game, visuals and sounds were vibe-coded with Claude Code.
 
+The full conversation with Claude Code that built the game is in [CHAT_HISTORY.txt](CHAT_HISTORY.txt).
+
 Our Space Apps project page: https://www.spaceappschallenge.org/2026/find-a-team/naa/?tab=project
 
 For the game, visit: https://mars-last-colony.vercel.app  
@@ -85,6 +87,15 @@ Tab: open the menu on Inventory, Tab again for the next page (Shift+Tab goes bac
 - **Safe base:** hostile creatures, dust devils and meteor impacts stay away from your habitats.
 - **Onboarding:** a guided tour of the screen and controls the first time you land. Skip (bottom right) ends it, and Settings → Replay the tour shows it again.
 - **Touch controls:** a rounded block-style joystick and buttons, sized and spaced for phones.
+
+## New in 4.8 to 4.10
+- **Characters:** a rebuilt creator with main pages and sub-pages, many more faces, hairstyles, clothes, glasses, hats and jewellery, and a colour spectrum for any colour.
+- **Tab menu in 3D:** a turning orbiter on Mission Lab, a hologram blueprint of the habitat on Colony, and 3D icons beside missions, research, crew and logbook entries. The journal looks like an open book.
+- **Crafting guide:** hover an ingredient for its name, or click it for a small draggable window with how to craft it and where to find it.
+- **Airlock:** the helmet lifts off to show the comm cap, the cap comes off and the suit pops off; the reverse when you go out.
+- **Movement:** walking is a chain of small left-right hops timed for Mars gravity.
+- **Multiplayer:** other players' cars are solid and show their owner's name, and online players appear on the compass and map.
+- **Interface:** one box shows the next task and the way to it, P sends Pip away or calls it back, and the expeditions list shows a photo of each landing site.
 
 ## New in 4.7
 - **Landing sites that look like their names:** the Ice-rich Plains is a flat ice sheet with blue ice-crystal mountains; the Crater Basin puts your base on the floor of a big meteorite crater; the Volcanic Highlands are a small plain ringed by four large volcanoes under a red sky; the Rocky Plains are ringed by pointed mountains; the Jezero-type Delta is unchanged. Each site in the expedition picker shows a picture of where your base will be.
